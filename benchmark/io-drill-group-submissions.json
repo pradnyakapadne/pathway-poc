@@ -1,0 +1,387 @@
+{
+  "prompts": {
+    "focus-shoe-ball": "Count the featured player's football touches over the entire clip. A touch begins each time a foot makes a fresh contact with the ball. A continuous sole roll counts once until release. Exclude footfalls, deceptive movements, free travel and turf bounces. Left and right mean the player's anatomical sides. Include a confirmed touch with unclear side in total only. Return total, left and right in the supplied schema, with concise descriptions. Report observed aggregate counts even if the timing is too uncertain for a complete list. Include only reliable timestamped events and mark incomplete timelines as partial.\n\nThis is a leg-focused view. Use the shin-to-shoe connection and the player's orientation to maintain the identity of each shoe, even when the legs cross or one shoe partly hides the other. Track the thin gap between the shoe and the ball: meeting, separating and meeting again counts twice. Check the ball's path immediately before and after each shoe reaches it, including short toe or outside-foot corrections. A synchronized deflection at a partly hidden shoe can corroborate a contact. Count each half of a back-and-forth movement independently, including same-foot pairs. Review short consecutive spans from beginning to end, recheck both boundaries between spans and include the last partial span. Independently tally each shoe and reconcile with the overall touch tally. Never assume equal side counts.",
+    "focus-two-ledgers": "Count the featured player's football touches over the entire clip. A touch begins each time a foot makes a fresh contact with the ball. A continuous sole roll counts once until release. Exclude footfalls, deceptive movements, free travel and turf bounces. Left and right mean the player's anatomical sides. Include a confirmed touch with unclear side in total only. Return total, left and right in the supplied schema, with concise descriptions. Report observed aggregate counts even if the timing is too uncertain for a complete list. Include only reliable timestamped events and mark incomplete timelines as partial.\n\nUse the close view for two independent tallies. First follow the ball from its first movement through the final frame, counting a discrete touch at every foot-caused impulse, including small resets, light traps and separate inside/outside taps. Then recount by following each shoe from the knee down, identifying which surface made contact and whether the ball had left the foot before the next touch. A shoe hiding behind the other is still identifiable from its leg and path just before and after the overlap. Compare the two tallies in successive short spans. Where the counts differ, review the contact-rich interval and resolve which apparent ball movements were distinct touches. Count brief double touches if the ball clearly separates. Count distinct contacts during the last interval and verify the total equals the side sum plus any genuinely unclear sides.",
+    "fullbody-cycle-decomposition": "Count the featured player's football touches over the entire clip. A touch begins each time a foot makes a fresh contact with the ball. A continuous sole roll counts once until release. Exclude footfalls, deceptive movements, free travel and turf bounces. Left and right mean the player's anatomical sides. Include a confirmed touch with unclear side in total only. Return total, left and right in the supplied schema, with concise descriptions. Report observed aggregate counts even if the timing is too uncertain for a complete list. Include only reliable timestamped events and mark incomplete timelines as partial.\n\nIn a wide full-body view, narrow your attention to the small area containing the feet and ball. Use the first clear repetition to identify the actual contact sequence. Break a complete repeat into separate pushes by ball trajectory and foot, including any short inside and outside return by the same foot. A leftward and a rightward leg of ball movement are separate potential contacts, and an extra brief correction can create another. Watch the ankle, toe and ball together rather than counting the player's sway. Count complete repeating sequences per section, multiply by the number of contacts actually verified in that sequence, then add any observed incomplete cycles and corrections. In steady sections where frames make individual instants difficult to see, corroborate the repetition using both ankle movement and ball departures; change the per-cycle tally when the pattern changes. Never take the number on a screen timer, a time interval, or a body sway as a touch. In irregular or occluded sections use only contacts supported by motion. Reconcile per-side and total counts across the whole clip, including the opening and closing movements.",
+    "fullbody-cadence-check": "Count the featured player's football touches over the entire clip. A touch begins each time a foot makes a fresh contact with the ball. A continuous sole roll counts once until release. Exclude footfalls, deceptive movements, free travel and turf bounces. Left and right mean the player's anatomical sides. Include a confirmed touch with unclear side in total only. Return total, left and right in the supplied schema, with concise descriptions. Report observed aggregate counts even if the timing is too uncertain for a complete list. Include only reliable timestamped events and mark incomplete timelines as partial.\n\nThe camera can make the foot and ball appear small. Track the ball relative to both shoes. Use rapid direction changes and the recovery of each ankle to separate small back-to-back motions that look like one movement at a glance. Count the push away and a separately contacted return as two. Use two checks: count in consecutive short intervals from first to last frame, then cross-check each sustained drill bout against its observed repeating motion. For a clearly periodic bout, measure elapsed time across several identifiable repetitions, establish the contacts per repetition from the clearest examples, and use the observed cadence as a cross-check where individual frames do not resolve a contact instant. Use that count estimate only when the same visible foot pattern and cadence persist. End a bout at a pause, cut, or change in rhythm, then account for partial repetitions by direct observation. Recount the fastest sections independently. One second can contain multiple actual touches. Ignore on-screen countdowns when determining counts. Allocate touches to anatomical sides from the observed leg pattern and avoid splitting an odd or ambiguous tally evenly by default.",
+    "angle-occlusion-bridge": "Count the featured player's football touches over the entire clip. A touch begins each time a foot makes a fresh contact with the ball. A continuous sole roll counts once until release. Exclude footfalls, deceptive movements, free travel and turf bounces. Left and right mean the player's anatomical sides. Include a confirmed touch with unclear side in total only. Return total, left and right in the supplied schema, with concise descriptions. Report observed aggregate counts even if the timing is too uncertain for a complete list. Include only reliable timestamped events and mark incomplete timelines as partial.\n\nFor an oblique view, establish anatomical left and right using the player's torso, hips and connected legs, independent of image position. Follow the near and far shoes even when their outlines overlap. Track the direction, speed and apparent depth of the ball across each crossing. A separate contact during a brief overlap may be counted when the ball departs in a new direction at that shoe or the pushing foot is visible as the ball emerges. When a contact is clear but the leg remains ambiguous, count it in total with unknown side. Check both directions of every oscillation and same-foot redirections. Divide the clip into short consecutive intervals and reconcile their left, right and unknown counts. Cross-check by following the ball from its first move to its last active touch.",
+    "angle-trajectory-ledger": "Count the featured player's football touches over the entire clip. A touch begins each time a foot makes a fresh contact with the ball. A continuous sole roll counts once until release. Exclude footfalls, deceptive movements, free travel and turf bounces. Left and right mean the player's anatomical sides. Include a confirmed touch with unclear side in total only. Return total, left and right in the supplied schema, with concise descriptions. Report observed aggregate counts even if the timing is too uncertain for a complete list. Include only reliable timestamped events and mark incomplete timelines as partial.\n\nFor footage filmed diagonally, track the ball before assigning feet. Follow the outbound path, turnaround near a shoe and return path. A turnaround or acceleration caused by the other shoe is a new touch. Separate close contacts inside the same swing and reset the count of distinct actions at each ball release. Use the hip-to-knee-to-shoe connection just before and after crossings to identify sides, and use neighboring clear frames to disambiguate brief overlaps. Examine the entire first, middle and final sections, then verify the fast sections by following each shoe rather than counting ball oscillations. Do not turn one oscillation into one touch without examining both ends. Sum the per-side subtotals only after the separate verification pass.",
+    "focus-contact-boundaries": "Count every distinct foot-to-ball contact by the featured player from the first frame to the last. Use a close-up of the feet to notice subtle contact and release, including short traps, inside touches, outside touches and corrections. Follow the ball before and after each move. A new touch requires a new foot contact. Count brief flashes of contact when the ball's motion changes at the shoe, even if the exact timestamp falls between frames. Exclude ground bounces, nearby steps, and any continuation of one sustained drag. Watch both ends of every back-and-forth ball path, including times the same foot makes two separate contacts.\n\nMake a whole-clip tally by scanning each second in order. In each second follow the ball through every observable change, then check the anatomical left and right shoes independently. Track shoe identity through brief crossings by following each connected leg. Review any second where the ball and shoes overlap for smaller touches between larger swings. Include all contacts in the opening and closing partial seconds. Add independently counted left and right values and any clear contacts with uncertain foot; avoid rounding or equalizing totals by side. Output the whole-clip total, left, and right counts in the supplied schema. Use partial event coverage and keep only reliable timestamps when necessary.",
+    "fullbody-independent-estimates": "Count actual separate football touches by the featured player in wide footage from the first frame to the last. For every bout of rapid ball control, focus on the bottom portion of the player, both shoes, and the ball. A fresh touch occurs when a foot gives the ball a new push, stop, or redirection. Opposite pushes and rapid return touches are separate when the ball leaves the shoe in between. Sustained contact during one sole roll is one touch. A body sway, floor bounce, on-screen graphic, foot movement without a ball response, and a ball's free travel are not touches.\n\nFirst estimate the number of contacts in the complete bout from the consecutive departures and turnarounds of the ball, looking at the fastest portions twice. Separately estimate the count by identifying the repeating leg-and-ball sequence and how many *distinct shoe contacts* occur inside one complete sequence. Count the complete sequences in each continuous bout, including both directions and any separate correction contacts, then add actual contacts in incomplete opening, ending and transition sequences. A cycle can have several contacts in a fraction of a second; do not conflate visual sampling frequency with the player's speed. Only carry the pattern through a span when the same actual ball and ankle motion continues to support it. Reset the accounting at a pause or an edit. Use clearly synchronized impact sounds only to corroborate visible ball action. If the two tallies differ, revisit the busiest seconds before finalizing a whole-clip best estimate. Attribute anatomical sides from the connected leg movement and include unclear-side contacts only in the total. Return the required counts even if their times are uncertain, and keep only reliable observed events.",
+    "angle-motion-crosscheck": "Audit one soccer player's actual foot-to-ball contacts in the entire clip. Treat each separate meeting of ball and foot as one, whether slight, fast or large. Read the ball's motion first: trace each outward and inward leg of its path, including small rebounds off the athlete's feet, and look for independent pushes within what may look like one full movement. For each change verify that a foot directly caused it. A foot can release and touch a moving ball twice in rapid succession. A touch can be established by consecutive views of the ball with a clearly associated foot even if the precise instant falls between frames. A continuous drag counts once until release; exclude the turf bounce, passive free travel and nearby footfalls.\n\nMake an internal tally separately for the opening, middle and ending thirds. Within each third use the shortest consecutive intervals you can reliably distinguish. First tally all detected touches, then trace the player's anatomical left and right legs and allocate those touches. For periodic portions use the repetitious foot sequence as an independent verification: identify how many *contact events* each distinct movement contributes, count completed repetitions across the footage, then add verified touches from partial repetitions and changes in pattern. Resolve discrepancies by reviewing the relevant third; keep uncertain-side contacts in total only. Avoid estimating from running time or assuming a balanced left/right pattern. Return total, left, right using the required schema. Set the event array empty and coverage partial if only the aggregate can be reliably scored."
+  },
+  "submissions": [
+    {
+      "variant": "focus-shoe-ball",
+      "group": "focus",
+      "file": "iodrill_backlegfocus_720p.mp4",
+      "id": "228c3cf6-30af-426f-9dbc-bb4fc96d46e3",
+      "phase": "tuning"
+    },
+    {
+      "variant": "focus-shoe-ball",
+      "group": "focus",
+      "file": "iodrill_frontlegfocus_720p.mp4",
+      "id": "dc635c15-3935-4a95-8562-181828380077",
+      "phase": "tuning"
+    },
+    {
+      "variant": "focus-two-ledgers",
+      "group": "focus",
+      "file": "iodrill_backlegfocus_720p.mp4",
+      "id": "d0981f10-3acc-470a-8030-e1d85d757de5",
+      "phase": "tuning"
+    },
+    {
+      "variant": "focus-two-ledgers",
+      "group": "focus",
+      "file": "iodrill_frontlegfocus_720p.mp4",
+      "id": "850a8fa7-9f9b-41a6-9be9-8c26b3a0c0c6",
+      "phase": "tuning"
+    },
+    {
+      "variant": "fullbody-cycle-decomposition",
+      "group": "fullbody",
+      "file": "iodrill_fullbody2_720p.mp4",
+      "id": "4f0374b9-e223-49d1-82f4-22238581fc2f",
+      "phase": "tuning"
+    },
+    {
+      "variant": "fullbody-cycle-decomposition",
+      "group": "fullbody",
+      "file": "iodrill_fullbody_720p.mp4",
+      "id": "3581ce83-42f3-48c9-bff8-e5e4a18a7531",
+      "phase": "tuning"
+    },
+    {
+      "variant": "fullbody-cadence-check",
+      "group": "fullbody",
+      "file": "iodrill_fullbody2_720p.mp4",
+      "id": "defcba61-bfc2-4a08-9985-ba64b4ed1b0d",
+      "phase": "tuning"
+    },
+    {
+      "variant": "fullbody-cadence-check",
+      "group": "fullbody",
+      "file": "iodrill_fullbody_720p.mp4",
+      "id": "9dde6db1-f234-4db2-af49-387561acd334",
+      "phase": "tuning"
+    },
+    {
+      "variant": "angle-occlusion-bridge",
+      "group": "angle",
+      "file": "iodrill_rightfocusangle_720p.mp4",
+      "id": "b53279df-6e18-4ea2-8fc1-8b78bba045f0",
+      "phase": "tuning"
+    },
+    {
+      "variant": "angle-trajectory-ledger",
+      "group": "angle",
+      "file": "iodrill_rightfocusangle_720p.mp4",
+      "id": "8295bd3b-c3ef-40a1-b47b-fa1e8001b92d",
+      "phase": "tuning"
+    },
+    {
+      "file": "iodrill_backlegfocus_720p.mp4",
+      "group": "focus",
+      "variant": "focus-contact-boundaries",
+      "phase": "tuning",
+      "id": "0a02682e-c5cf-47c6-a419-c5937b22d627"
+    },
+    {
+      "file": "iodrill_frontlegfocus_720p.mp4",
+      "group": "focus",
+      "variant": "focus-contact-boundaries",
+      "phase": "tuning",
+      "id": "d433396d-003c-45d8-86d2-a8c82e4bb5ad"
+    },
+    {
+      "file": "iodrill_fullbody2_720p.mp4",
+      "group": "fullbody",
+      "variant": "fullbody-independent-estimates",
+      "phase": "tuning",
+      "id": "bbc887a8-8ae0-4846-a511-0a7ce7489f50"
+    },
+    {
+      "file": "iodrill_fullbody_720p.mp4",
+      "group": "fullbody",
+      "variant": "fullbody-independent-estimates",
+      "phase": "tuning",
+      "id": "4eed8d84-a17e-4ffa-884f-ce52bce3f533"
+    },
+    {
+      "file": "iodrill_rightfocusangle_720p.mp4",
+      "group": "angle",
+      "variant": "angle-motion-crosscheck",
+      "phase": "repeat",
+      "repeat": 1,
+      "id": "84dd8ff5-181d-486f-b27c-5a00c6037fbe"
+    },
+    {
+      "file": "iodrill_rightfocusangle_720p.mp4",
+      "group": "angle",
+      "variant": "angle-motion-crosscheck",
+      "phase": "repeat",
+      "repeat": 2,
+      "id": "a8e0a1ba-5965-4731-9a00-f8d6c03203cf"
+    },
+    {
+      "file": "iodrill_rightfocusangle_720p.mp4",
+      "group": "angle",
+      "variant": "angle-motion-crosscheck",
+      "phase": "repeat",
+      "repeat": 3,
+      "id": "f68f97ad-e845-4ace-bcb0-0c8f12c9b1f4"
+    },
+    {
+      "file": "iodrill_rightfocusangle_720p.mp4",
+      "group": "angle",
+      "variant": "angle-motion-crosscheck",
+      "phase": "repeat",
+      "repeat": 4,
+      "id": "99e279d3-88e6-4d76-9736-f689ac06a8c8"
+    },
+    {
+      "file": "iodrill_backlegfocus_720p.mp4",
+      "group": "focus",
+      "variant": "focus-shoe-ball",
+      "phase": "repeat",
+      "repeat": 1,
+      "id": "b0941f8d-707a-4127-89fe-cb79cc033f10"
+    },
+    {
+      "file": "iodrill_frontlegfocus_720p.mp4",
+      "group": "focus",
+      "variant": "focus-shoe-ball",
+      "phase": "repeat",
+      "repeat": 1,
+      "id": "8fdb9eeb-ee7c-46df-a675-93e8a17f5cd8"
+    },
+    {
+      "file": "iodrill_fullbody2_720p.mp4",
+      "group": "fullbody",
+      "variant": "fullbody-cycle-decomposition",
+      "phase": "repeat",
+      "repeat": 1,
+      "id": "b2cc1612-db85-41b2-abec-6a6f2db77ef0"
+    },
+    {
+      "file": "iodrill_fullbody_720p.mp4",
+      "group": "fullbody",
+      "variant": "fullbody-cycle-decomposition",
+      "phase": "repeat",
+      "repeat": 1,
+      "id": "303c91ff-e10a-4a8b-a2cb-1a1922314a0d"
+    },
+    {
+      "file": "iodrill_backlegfocus_720p.mp4",
+      "group": "focus",
+      "variant": "focus-shoe-ball",
+      "phase": "repeat",
+      "repeat": 2,
+      "id": "3509617a-a9e4-4a92-a3a8-d9bdbf146b35"
+    },
+    {
+      "file": "iodrill_frontlegfocus_720p.mp4",
+      "group": "focus",
+      "variant": "focus-shoe-ball",
+      "phase": "repeat",
+      "repeat": 2,
+      "id": "04ebc3c4-7960-4e60-a887-9cea4c8a1154"
+    },
+    {
+      "file": "iodrill_fullbody2_720p.mp4",
+      "group": "fullbody",
+      "variant": "fullbody-cycle-decomposition",
+      "phase": "repeat",
+      "repeat": 2,
+      "id": "fc27f22a-8b72-4e74-aa25-efa4909371d0"
+    },
+    {
+      "file": "iodrill_fullbody_720p.mp4",
+      "group": "fullbody",
+      "variant": "fullbody-cycle-decomposition",
+      "phase": "repeat",
+      "repeat": 2,
+      "id": "71bf9874-591e-4365-8ada-e8331bfb9291"
+    },
+    {
+      "file": "iodrill_backlegfocus_720p.mp4",
+      "group": "focus",
+      "variant": "focus-shoe-ball",
+      "phase": "repeat",
+      "repeat": 3,
+      "id": "eef5dc89-e603-4975-877f-b4f7bcc352d5"
+    },
+    {
+      "file": "iodrill_frontlegfocus_720p.mp4",
+      "group": "focus",
+      "variant": "focus-shoe-ball",
+      "phase": "repeat",
+      "repeat": 3,
+      "id": "2b98dbcf-7494-4964-a3fd-16cc3caa995a"
+    },
+    {
+      "file": "iodrill_fullbody2_720p.mp4",
+      "group": "fullbody",
+      "variant": "fullbody-cycle-decomposition",
+      "phase": "repeat",
+      "repeat": 3,
+      "id": "7a523715-57e7-4a9e-82f1-1230a59cf173"
+    },
+    {
+      "file": "iodrill_fullbody_720p.mp4",
+      "group": "fullbody",
+      "variant": "fullbody-cycle-decomposition",
+      "phase": "repeat",
+      "repeat": 3,
+      "id": "8fab9739-d998-4da9-984b-0d8be4e154e3"
+    },
+    {
+      "file": "iodrill_backlegfocus_720p.mp4",
+      "group": "focus",
+      "variant": "focus-shoe-ball",
+      "phase": "repeat",
+      "repeat": 4,
+      "id": "544ca048-f2eb-42a6-b087-a89e426899dd"
+    },
+    {
+      "file": "iodrill_frontlegfocus_720p.mp4",
+      "group": "focus",
+      "variant": "focus-shoe-ball",
+      "phase": "repeat",
+      "repeat": 4,
+      "id": "f5048e01-340a-4d60-8abe-51999bf3c2ec"
+    },
+    {
+      "file": "iodrill_fullbody2_720p.mp4",
+      "group": "fullbody",
+      "variant": "fullbody-cycle-decomposition",
+      "phase": "repeat",
+      "repeat": 4,
+      "id": "7b31b3e9-befb-485a-881f-a2610e8443a8"
+    },
+    {
+      "file": "iodrill_fullbody_720p.mp4",
+      "group": "fullbody",
+      "variant": "fullbody-cycle-decomposition",
+      "phase": "repeat",
+      "repeat": 4,
+      "id": "2eca5b0a-5ad3-4874-ac83-df19919034b4"
+    }
+  ],
+  "clips": [
+    {
+      "file": "iodrill_backlegfocus_720p.mp4",
+      "group": "focus",
+      "videoId": "bfa376d4-5e1f-438c-b407-0914252a5d26"
+    },
+    {
+      "file": "iodrill_frontlegfocus_720p.mp4",
+      "group": "focus",
+      "videoId": "c4ab245f-1786-4aee-a7b1-ef8e2b3b4476"
+    },
+    {
+      "file": "iodrill_fullbody2_720p.mp4",
+      "group": "fullbody",
+      "videoId": "d93a779d-a537-43e0-9915-6a2e1afd6933"
+    },
+    {
+      "file": "iodrill_fullbody_720p.mp4",
+      "group": "fullbody",
+      "videoId": "8d6ce137-bd03-4303-ac3e-da7dec7dc39d"
+    },
+    {
+      "file": "iodrill_rightfocusangle_720p.mp4",
+      "group": "angle",
+      "videoId": "11ada16f-5274-4649-8bd6-018f6b7c87a8"
+    }
+  ],
+  "selection": {
+    "angle": "angle-motion-crosscheck",
+    "focus": "focus-shoe-ball",
+    "fullbody": "fullbody-cycle-decomposition"
+  },
+  "tuningScores": [
+    {
+      "group": "focus",
+      "variant": "focus-shoe-ball",
+      "errors": [
+        0.08421052631578947,
+        0.08333333333333333,
+        0.0851063829787234
+      ],
+      "allAt90": 1
+    },
+    {
+      "group": "focus",
+      "variant": "focus-two-ledgers",
+      "errors": [
+        0.08421052631578947,
+        0.08333333333333333,
+        0.0851063829787234
+      ],
+      "allAt90": 1
+    },
+    {
+      "group": "focus",
+      "variant": "focus-contact-boundaries",
+      "errors": [
+        0.08421052631578947,
+        0.08333333333333333,
+        0.0851063829787234
+      ],
+      "allAt90": 1
+    },
+    {
+      "group": "fullbody",
+      "variant": "fullbody-cycle-decomposition",
+      "errors": [
+        0.4482758620689655,
+        0.45454545454545453,
+        0.4418604651162791
+      ],
+      "allAt90": 0
+    },
+    {
+      "group": "fullbody",
+      "variant": "fullbody-independent-estimates",
+      "errors": [
+        0.4482758620689655,
+        0.45454545454545453,
+        0.4418604651162791
+      ],
+      "allAt90": 0
+    },
+    {
+      "group": "fullbody",
+      "variant": "fullbody-cadence-check",
+      "errors": [
+        0.45977011494252873,
+        0.4772727272727273,
+        0.4418604651162791
+      ],
+      "allAt90": 0
+    },
+    {
+      "group": "angle",
+      "variant": "angle-occlusion-bridge",
+      "errors": [
+        0.5106382978723404,
+        0.5,
+        0.5217391304347826
+      ],
+      "allAt90": 0
+    },
+    {
+      "group": "angle",
+      "variant": "angle-trajectory-ledger",
+      "errors": [
+        0.5106382978723404,
+        0.5,
+        0.5217391304347826
+      ],
+      "allAt90": 0
+    }
+  ]
+}

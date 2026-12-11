@@ -1,0 +1,138 @@
+[
+  {
+    "id": "ccbbb4bd-5eb4-408e-bd47-a934af082d9d",
+    "video": {
+      "id": "e9574efe-fd02-4140-93ce-7bee08e5cb6b",
+      "name": "dynamo-penalty.webm",
+      "durationSeconds": 10.466,
+      "origin": "pathway",
+      "expired": false,
+      "reusable": true,
+      "playbackAvailable": true
+    },
+    "status": "completed",
+    "prompt": "Analyze visible foot-to-ball contacts in this football drill.\r\nCount one touch per distinct contact. Exclude bounces, near misses and inferred contacts.\r\nReturn whole-clip total, left and right counts or null when a count is indeterminate.\r\nUse the player's anatomical left and right. If the contact is clear but the foot is\r\nunclear, set its foot to unknown. Include only observed contacts in events and use\r\nseconds relative to the beginning of the video, with fractional seconds if supported.\r\nUse complete coverage only when the contact list covers the entire clip. Mark gaps,\r\nocclusion and uncertainty in observations using times relative to the clip start.\r\nDo not generate regular timestamps to fill gaps. Confidence is an estimate from 0 to 1.\r\nDescribe the drill and report a qualitative movement speed.\r\nCount only visible foot-to-ball contacts by the player taking the penalty, through their follow-through.",
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "createdAt": 1796834504558,
+    "updatedAt": 1796834546372,
+    "error": null,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 1,
+      "left": 0,
+      "right": 1,
+      "durationSeconds": 10.466,
+      "events": [
+        {
+          "timeSeconds": 3.5,
+          "type": "touch",
+          "foot": "right",
+          "note": "Player strikes the ball from the penalty spot with their right foot."
+        }
+      ],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "preparation",
+          "visibility": "clear",
+          "note": "Wide shot of the stadium showing the penalty setup. Players are visible on the pitch."
+        },
+        {
+          "timeSeconds": 3.5,
+          "phase": "contact",
+          "visibility": "clear",
+          "note": "The penalty taker strikes the ball. The contact is visible from a distance."
+        },
+        {
+          "timeSeconds": 5.5,
+          "phase": "post-contact",
+          "visibility": "occluded",
+          "note": "Camera pans rapidly away from the pitch towards the stands, obscuring the follow-through and ball trajectory."
+        }
+      ],
+      "eventCoverage": "partial",
+      "warnings": [],
+      "confidence": 0.6,
+      "speed": "moderate",
+      "description": "A player takes a penalty kick from the penalty spot towards the goal during a match. The camera then pans to the crowd celebrating."
+    },
+    "usage": {
+      "outputTokens": 342,
+      "inputTokens": 8251
+    },
+    "clipId": "dynamo-penalty"
+  },
+  {
+    "id": "7be26f01-102f-45c9-901f-59905d0e2900",
+    "video": {
+      "id": "10b95194-9242-4a50-94de-7ffedfa5f159",
+      "name": "partizan-penalty.webm",
+      "durationSeconds": 5.85,
+      "origin": "pathway",
+      "expired": false,
+      "reusable": true,
+      "playbackAvailable": true
+    },
+    "status": "completed",
+    "prompt": "Analyze visible foot-to-ball contacts in this football drill.\r\nCount one touch per distinct contact. Exclude bounces, near misses and inferred contacts.\r\nReturn whole-clip total, left and right counts or null when a count is indeterminate.\r\nUse the player's anatomical left and right. If the contact is clear but the foot is\r\nunclear, set its foot to unknown. Include only observed contacts in events and use\r\nseconds relative to the beginning of the video, with fractional seconds if supported.\r\nUse complete coverage only when the contact list covers the entire clip. Mark gaps,\r\nocclusion and uncertainty in observations using times relative to the clip start.\r\nDo not generate regular timestamps to fill gaps. Confidence is an estimate from 0 to 1.\r\nDescribe the drill and report a qualitative movement speed.\r\nCount only visible foot-to-ball contacts by the player taking the penalty, through their follow-through.",
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "createdAt": 1796834547717,
+    "updatedAt": 1796834581409,
+    "error": null,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 1,
+      "left": 0,
+      "right": 1,
+      "durationSeconds": 5.85,
+      "events": [
+        {
+          "timeSeconds": 3.5,
+          "type": "touch",
+          "foot": "right",
+          "note": "Player strikes the ball with their right foot to take the penalty kick."
+        }
+      ],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "preparation",
+          "visibility": "occluded",
+          "note": "Wide shot of the stadium. The player and ball are visible but too distant to clearly observe foot-to-ball contact details."
+        },
+        {
+          "timeSeconds": 2.5,
+          "phase": "approach",
+          "visibility": "occluded",
+          "note": "Player begins run-up. Distance and resolution make specific foot contacts indeterminate until the strike."
+        },
+        {
+          "timeSeconds": 3.5,
+          "phase": "strike",
+          "visibility": "clear",
+          "note": "Visible right-foot contact as the player strikes the ball."
+        },
+        {
+          "timeSeconds": 4.5,
+          "phase": "follow-through",
+          "visibility": "clear",
+          "note": "Ball is in flight towards the goal. No further contacts observed."
+        }
+      ],
+      "eventCoverage": "partial",
+      "warnings": [],
+      "confidence": 0.6,
+      "speed": "moderate",
+      "description": "A player in a white kit takes a penalty kick from the penalty spot towards the goal. The goalkeeper dives to their left but the ball goes into the net."
+    },
+    "usage": {
+      "outputTokens": 403,
+      "inputTokens": 4945
+    },
+    "clipId": "partizan-penalty"
+  }
+]

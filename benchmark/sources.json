@@ -1,0 +1,63 @@
+{
+  "sources": [
+    {
+      "id": "repcount-juggling",
+      "url": "https://svip-lab.github.io/dataset/RepCount_dataset",
+      "availableLabels": ["repetition count", "start and end of repetition cycles"],
+      "metric": "juggling count error",
+      "selectionRule": "Use only clips with one visible foot-to-ball contact per labeled cycle and established processing rights.",
+      "screeningStatus": "Publisher description verified. Archive and clip-level rights pending."
+    },
+    {
+      "id": "mendeley-penalties",
+      "url": "https://data.mendeley.com/datasets/brx9bsxnpx/2",
+      "availableLabels": ["contact frame at end of pose sequence", "player footedness"],
+      "metric": "isolated kick timing error",
+      "selectionRule": "Confirm each video maps to a pose sequence and align its contact frame. Use foot labels only if the source confirms the actual kicking foot.",
+      "screeningStatus": "Publisher metadata confirmed the video ZIP, the label CSV and CC BY 4.0. The official file download and preview requests returned HTTP 403. No clip-to-frame alignment has been verified."
+    },
+    {
+      "id": "countix-juggling",
+      "url": "https://huggingface.co/datasets/Vision-Decision/Glance-Video/viewer/countix/train",
+      "availableLabels": ["clip time range", "repetition count"],
+      "metric": "juggling count error",
+      "selectionRule": "Verify footage access and reuse rights for each source clip. Check that repetitions correspond to foot contacts.",
+      "screeningStatus": "Labeled soccer-juggling rows verified. Footage rights and clip-level alignment pending.",
+      "exampleSourceIds": ["k8na6FbyPIw", "sAaOphUy0dQ", "o-cqzn47rss"]
+    }
+  ],
+  "approvedClips": [
+    {
+      "id": "dynamo-penalty",
+      "metric": "exploratory penalty-taker contact",
+      "source": "https://commons.wikimedia.org/wiki/File:FC_Dynamo_Kyiv_vs_FK_Partizan_07-12-2017_(penalty_kick_for_Dynamo).webm",
+      "credit": "Visem, Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "dynamo-penalty.webm",
+      "sha1": "26cd9647f8f9338c488a7d6bebcf1596132e749d",
+      "durationSeconds": 10.466,
+      "labels": "Exploratory frame inspection before model execution. Kick bracketed by 3.229 s and 3.263 s. Kicking foot not scored.",
+      "reference": {
+        "counts": { "total": 1 },
+        "events": [{ "timeSeconds": 3.246 }],
+        "exhaustiveEvents": true
+      }
+    },
+    {
+      "id": "partizan-penalty",
+      "metric": "exploratory penalty-taker contact",
+      "source": "https://commons.wikimedia.org/wiki/File:FC_Dynamo_Kyiv_vs_FK_Partizan_07-12-2017_(penalty_kick_for_Partizan).webm",
+      "credit": "Visem, Wikimedia Commons",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "partizan-penalty.webm",
+      "sha1": "8eb29ea43a668330d00d5018bad54b91e3583537",
+      "durationSeconds": 5.9,
+      "labels": "Exploratory frame inspection before model execution. Kick bracketed by 3.629 s and 3.662 s. Kicking foot not scored.",
+      "reference": {
+        "counts": { "total": 1 },
+        "events": [{ "timeSeconds": 3.646 }],
+        "exhaustiveEvents": true
+      }
+    }
+  ]
+}

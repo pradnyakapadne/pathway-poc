@@ -1,0 +1,1091 @@
+[
+  {
+    "variant": "motion-crosscheck",
+    "priorityOverall": [
+      74.72527472527473,
+      73.91304347826086,
+      75.55555555555556
+    ],
+    "allOverall": [
+      79.91266375545851,
+      79.3103448275862,
+      80.53097345132744
+    ],
+    "priorityClipsAt90": 1,
+    "rows": [
+      {
+        "clip": "backlegfocus",
+        "reference": [
+          45,
+          23,
+          22
+        ],
+        "counts": [
+          40,
+          20,
+          20
+        ],
+        "accuracy": [
+          88.88888888888889,
+          86.95652173913044,
+          90.9090909090909
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 40,
+        "runId": "9982139d-3a1b-42ba-9232-93c0b752d768"
+      },
+      {
+        "clip": "frontlegfocus",
+        "reference": [
+          50,
+          25,
+          25
+        ],
+        "counts": [
+          48,
+          24,
+          24
+        ],
+        "accuracy": [
+          96,
+          96,
+          96
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 79,
+        "runId": "b22a7071-4685-4f1d-aaf8-5878acd81716"
+      },
+      {
+        "clip": "fullbody2",
+        "reference": [
+          37,
+          18,
+          19
+        ],
+        "counts": [
+          22,
+          11,
+          11
+        ],
+        "accuracy": [
+          59.45945945945945,
+          61.111111111111114,
+          57.89473684210527
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 22,
+        "runId": "4ad6827d-9b27-44c2-a522-0c734fd4a29c"
+      },
+      {
+        "clip": "fullbody",
+        "reference": [
+          50,
+          26,
+          24
+        ],
+        "counts": [
+          26,
+          13,
+          13
+        ],
+        "accuracy": [
+          52,
+          50,
+          54.16666666666667
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 26,
+        "runId": "393873a3-ea54-4823-b65f-ee16dc7e2ac6"
+      },
+      {
+        "clip": "rightfocusangle",
+        "reference": [
+          47,
+          24,
+          23
+        ],
+        "counts": [
+          47,
+          24,
+          23
+        ],
+        "accuracy": [
+          100,
+          100,
+          100
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 78,
+        "runId": "d1802af8-a608-4d58-8a51-4110d35643b1"
+      }
+    ]
+  },
+  {
+    "variant": "motion-crosscheck-repeat",
+    "priorityOverall": [
+      74.72527472527473,
+      73.91304347826086,
+      75.55555555555556
+    ],
+    "allOverall": [
+      79.47598253275109,
+      78.44827586206897,
+      80.53097345132744
+    ],
+    "priorityClipsAt90": 1,
+    "rows": [
+      {
+        "clip": "backlegfocus",
+        "reference": [
+          45,
+          23,
+          22
+        ],
+        "counts": [
+          40,
+          20,
+          20
+        ],
+        "accuracy": [
+          88.88888888888889,
+          86.95652173913044,
+          90.9090909090909
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 40,
+        "runId": "70ba4e46-1012-4953-b31f-36fc054567b7"
+      },
+      {
+        "clip": "frontlegfocus",
+        "reference": [
+          50,
+          25,
+          25
+        ],
+        "counts": [
+          48,
+          24,
+          24
+        ],
+        "accuracy": [
+          96,
+          96,
+          96
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 60,
+        "runId": "b7d92112-9055-4dd0-bba7-12d1198fb70f"
+      },
+      {
+        "clip": "fullbody2",
+        "reference": [
+          37,
+          18,
+          19
+        ],
+        "counts": [
+          22,
+          11,
+          11
+        ],
+        "accuracy": [
+          59.45945945945945,
+          61.111111111111114,
+          57.89473684210527
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 22,
+        "runId": "78325c20-2f13-4a44-aea1-e59383b6a56e"
+      },
+      {
+        "clip": "fullbody",
+        "reference": [
+          50,
+          26,
+          24
+        ],
+        "counts": [
+          26,
+          13,
+          13
+        ],
+        "accuracy": [
+          52,
+          50,
+          54.16666666666667
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 26,
+        "runId": "898eab70-9ca2-4bfc-98f0-7bad33f11cde"
+      },
+      {
+        "clip": "rightfocusangle",
+        "reference": [
+          47,
+          24,
+          23
+        ],
+        "counts": [
+          46,
+          23,
+          23
+        ],
+        "accuracy": [
+          97.87234042553192,
+          95.83333333333334,
+          100
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 47,
+        "runId": "fd59d06a-269f-4cfc-8f0b-b25abd683b70"
+      }
+    ]
+  },
+  {
+    "variant": "windowed-tally",
+    "priorityOverall": [
+      74.17582417582418,
+      73.91304347826086,
+      74.44444444444444
+    ],
+    "allOverall": [
+      79.47598253275109,
+      79.3103448275862,
+      79.64601769911505
+    ],
+    "priorityClipsAt90": 1,
+    "rows": [
+      {
+        "clip": "backlegfocus",
+        "reference": [
+          45,
+          23,
+          22
+        ],
+        "counts": [
+          40,
+          20,
+          20
+        ],
+        "accuracy": [
+          88.88888888888889,
+          86.95652173913044,
+          90.9090909090909
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 0,
+        "runId": "fe901275-aa84-4b42-aa22-7743b4e07602"
+      },
+      {
+        "clip": "frontlegfocus",
+        "reference": [
+          50,
+          25,
+          25
+        ],
+        "counts": [
+          48,
+          24,
+          24
+        ],
+        "accuracy": [
+          96,
+          96,
+          96
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 0,
+        "runId": "2b59219a-5578-4b83-ab18-7cc98dff722e"
+      },
+      {
+        "clip": "fullbody2",
+        "reference": [
+          37,
+          18,
+          19
+        ],
+        "counts": [
+          21,
+          11,
+          10
+        ],
+        "accuracy": [
+          56.75675675675676,
+          61.111111111111114,
+          52.63157894736843
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 21,
+        "runId": "5b76dd06-3eca-463f-9e6c-c01696c2b164"
+      },
+      {
+        "clip": "fullbody",
+        "reference": [
+          50,
+          26,
+          24
+        ],
+        "counts": [
+          26,
+          13,
+          13
+        ],
+        "accuracy": [
+          52,
+          50,
+          54.16666666666667
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 0,
+        "runId": "6f58ded1-ef4b-407c-9670-72c46e674b1a"
+      },
+      {
+        "clip": "rightfocusangle",
+        "reference": [
+          47,
+          24,
+          23
+        ],
+        "counts": [
+          47,
+          24,
+          23
+        ],
+        "accuracy": [
+          100,
+          100,
+          100
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 24,
+        "runId": "799cee1a-dba3-4525-b2f0-31392adfe4c7"
+      }
+    ]
+  },
+  {
+    "variant": "sequence-boundaries",
+    "priorityOverall": [
+      74.17582417582418,
+      73.91304347826086,
+      74.44444444444444
+    ],
+    "allOverall": [
+      79.47598253275109,
+      79.3103448275862,
+      79.64601769911505
+    ],
+    "priorityClipsAt90": 1,
+    "rows": [
+      {
+        "clip": "backlegfocus",
+        "reference": [
+          45,
+          23,
+          22
+        ],
+        "counts": [
+          40,
+          20,
+          20
+        ],
+        "accuracy": [
+          88.88888888888889,
+          86.95652173913044,
+          90.9090909090909
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 68,
+        "runId": "e3e0cd1c-fd5d-493a-a198-8420b990ab0d"
+      },
+      {
+        "clip": "frontlegfocus",
+        "reference": [
+          50,
+          25,
+          25
+        ],
+        "counts": [
+          47,
+          24,
+          23
+        ],
+        "accuracy": [
+          94,
+          96,
+          92
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 51,
+        "runId": "2bfaecaf-eb5a-4d36-8efe-44cb1b868e3f"
+      },
+      {
+        "clip": "fullbody2",
+        "reference": [
+          37,
+          18,
+          19
+        ],
+        "counts": [
+          22,
+          11,
+          11
+        ],
+        "accuracy": [
+          59.45945945945945,
+          61.111111111111114,
+          57.89473684210527
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 22,
+        "runId": "737e1cdd-57e8-4266-9ba9-b13954def4ee"
+      },
+      {
+        "clip": "fullbody",
+        "reference": [
+          50,
+          26,
+          24
+        ],
+        "counts": [
+          26,
+          13,
+          13
+        ],
+        "accuracy": [
+          52,
+          50,
+          54.16666666666667
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 26,
+        "runId": "93a1f7ab-a154-4e2b-bdc6-59614db75925"
+      },
+      {
+        "clip": "rightfocusangle",
+        "reference": [
+          47,
+          24,
+          23
+        ],
+        "counts": [
+          47,
+          24,
+          23
+        ],
+        "accuracy": [
+          100,
+          100,
+          100
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 48,
+        "runId": "4b7d76ab-61e0-4b6e-a1ef-a4769b7e124c"
+      }
+    ]
+  },
+  {
+    "variant": "repetition-audit",
+    "priorityOverall": [
+      73.62637362637363,
+      72.82608695652173,
+      74.44444444444444
+    ],
+    "allOverall": [
+      79.03930131004367,
+      78.44827586206897,
+      79.64601769911505
+    ],
+    "priorityClipsAt90": 1,
+    "rows": [
+      {
+        "clip": "backlegfocus",
+        "reference": [
+          45,
+          23,
+          22
+        ],
+        "counts": [
+          40,
+          20,
+          20
+        ],
+        "accuracy": [
+          88.88888888888889,
+          86.95652173913044,
+          90.9090909090909
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 39,
+        "runId": "66f2cb0e-5267-4954-8f27-b883a1b2f2b1"
+      },
+      {
+        "clip": "frontlegfocus",
+        "reference": [
+          50,
+          25,
+          25
+        ],
+        "counts": [
+          46,
+          23,
+          23
+        ],
+        "accuracy": [
+          92,
+          92,
+          92
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 59,
+        "runId": "f1067ace-dc98-4eac-acbf-ff43cd7b792d"
+      },
+      {
+        "clip": "fullbody2",
+        "reference": [
+          37,
+          18,
+          19
+        ],
+        "counts": [
+          22,
+          11,
+          11
+        ],
+        "accuracy": [
+          59.45945945945945,
+          61.111111111111114,
+          57.89473684210527
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 22,
+        "runId": "87a1475d-96a7-415c-bdf7-a7e65683ef5d"
+      },
+      {
+        "clip": "fullbody",
+        "reference": [
+          50,
+          26,
+          24
+        ],
+        "counts": [
+          26,
+          13,
+          13
+        ],
+        "accuracy": [
+          52,
+          50,
+          54.16666666666667
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 26,
+        "runId": "4b9af0ed-5a3b-46c9-a8f0-9f38740fbcb7"
+      },
+      {
+        "clip": "rightfocusangle",
+        "reference": [
+          47,
+          24,
+          23
+        ],
+        "counts": [
+          47,
+          24,
+          23
+        ],
+        "accuracy": [
+          100,
+          100,
+          100
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 32,
+        "runId": "65ad8aab-c6db-44df-af5f-18b7f5aeebf9"
+      }
+    ]
+  },
+  {
+    "variant": "contact-pairs",
+    "priorityOverall": [
+      73.62637362637363,
+      72.82608695652173,
+      74.44444444444444
+    ],
+    "allOverall": [
+      79.03930131004367,
+      78.44827586206897,
+      79.64601769911505
+    ],
+    "priorityClipsAt90": 1,
+    "rows": [
+      {
+        "clip": "backlegfocus",
+        "reference": [
+          45,
+          23,
+          22
+        ],
+        "counts": [
+          40,
+          20,
+          20
+        ],
+        "accuracy": [
+          88.88888888888889,
+          86.95652173913044,
+          90.9090909090909
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 40,
+        "runId": "0fcbd539-dbcd-4ea5-8bbe-a4eab7b6a043"
+      },
+      {
+        "clip": "frontlegfocus",
+        "reference": [
+          50,
+          25,
+          25
+        ],
+        "counts": [
+          46,
+          23,
+          23
+        ],
+        "accuracy": [
+          92,
+          92,
+          92
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 47,
+        "runId": "67a72a63-cc99-43c4-be08-e1529ac5b319"
+      },
+      {
+        "clip": "fullbody2",
+        "reference": [
+          37,
+          18,
+          19
+        ],
+        "counts": [
+          22,
+          11,
+          11
+        ],
+        "accuracy": [
+          59.45945945945945,
+          61.111111111111114,
+          57.89473684210527
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 43,
+        "runId": "4eff8376-44d8-436a-a5a1-43393d37eac9"
+      },
+      {
+        "clip": "fullbody",
+        "reference": [
+          50,
+          26,
+          24
+        ],
+        "counts": [
+          26,
+          13,
+          13
+        ],
+        "accuracy": [
+          52,
+          50,
+          54.16666666666667
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 26,
+        "runId": "7148f824-de51-4562-8a77-9e461b20be5c"
+      },
+      {
+        "clip": "rightfocusangle",
+        "reference": [
+          47,
+          24,
+          23
+        ],
+        "counts": [
+          47,
+          24,
+          23
+        ],
+        "accuracy": [
+          100,
+          100,
+          100
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 47,
+        "runId": "79e71d01-a67f-4a4f-bba9-83b54b50263d"
+      }
+    ]
+  },
+  {
+    "variant": "baseline",
+    "priorityOverall": [
+      65.93406593406593,
+      65.21739130434783,
+      66.66666666666667
+    ],
+    "allOverall": [
+      62.44541484716157,
+      62.06896551724138,
+      62.83185840707964
+    ],
+    "priorityClipsAt90": 1,
+    "rows": [
+      {
+        "clip": "backlegfocus",
+        "reference": [
+          45,
+          23,
+          22
+        ],
+        "counts": [
+          39,
+          20,
+          19
+        ],
+        "accuracy": [
+          86.66666666666667,
+          86.95652173913044,
+          86.36363636363636
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 68,
+        "runId": "745d8f34-e5a7-4eb5-8dd5-ead309b1dd47"
+      },
+      {
+        "clip": "frontlegfocus",
+        "reference": [
+          50,
+          25,
+          25
+        ],
+        "counts": [
+          47,
+          24,
+          23
+        ],
+        "accuracy": [
+          94,
+          96,
+          92
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 40,
+        "runId": "546ecf0e-89a0-4bd7-81ee-42097127a7b4"
+      },
+      {
+        "clip": "fullbody2",
+        "reference": [
+          37,
+          18,
+          19
+        ],
+        "counts": [
+          21,
+          10,
+          11
+        ],
+        "accuracy": [
+          56.75675675675676,
+          55.55555555555556,
+          57.89473684210527
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 21,
+        "runId": "42b7b5b1-aedb-45ca-8758-2b40fb2b3781"
+      },
+      {
+        "clip": "fullbody",
+        "reference": [
+          50,
+          26,
+          24
+        ],
+        "counts": [
+          13,
+          6,
+          7
+        ],
+        "accuracy": [
+          26,
+          23.076923076923073,
+          29.166666666666664
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 13,
+        "runId": "1a6ffef9-cfe5-4de0-88de-f2399f2abfa7"
+      },
+      {
+        "clip": "rightfocusangle",
+        "reference": [
+          47,
+          24,
+          23
+        ],
+        "counts": [
+          23,
+          12,
+          11
+        ],
+        "accuracy": [
+          48.93617021276596,
+          50,
+          47.82608695652174
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 23,
+        "runId": "b374aa7a-6092-4928-b812-f8e993c325cc"
+      }
+    ]
+  },
+  {
+    "variant": "left-right-passes",
+    "priorityOverall": [
+      54.94505494505495,
+      54.347826086956516,
+      55.55555555555556
+    ],
+    "allOverall": [
+      54.14847161572052,
+      53.448275862068975,
+      54.86725663716814
+    ],
+    "priorityClipsAt90": 0,
+    "rows": [
+      {
+        "clip": "backlegfocus",
+        "reference": [
+          45,
+          23,
+          22
+        ],
+        "counts": [
+          40,
+          20,
+          20
+        ],
+        "accuracy": [
+          88.88888888888889,
+          86.95652173913044,
+          90.9090909090909
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 40,
+        "runId": "1ed7a42d-fdfe-4851-9d9f-67d2f0b679cf"
+      },
+      {
+        "clip": "frontlegfocus",
+        "reference": [
+          50,
+          25,
+          25
+        ],
+        "counts": [
+          24,
+          12,
+          12
+        ],
+        "accuracy": [
+          48,
+          48,
+          48
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 39,
+        "runId": "fa6a46d5-0f7d-4cda-8ce5-7d6d3f60582b"
+      },
+      {
+        "clip": "fullbody2",
+        "reference": [
+          37,
+          18,
+          19
+        ],
+        "counts": [
+          22,
+          11,
+          11
+        ],
+        "accuracy": [
+          59.45945945945945,
+          61.111111111111114,
+          57.89473684210527
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 22,
+        "runId": "4cbdbf4a-02f3-43a4-86fa-da3cc181cdc4"
+      },
+      {
+        "clip": "fullbody",
+        "reference": [
+          50,
+          26,
+          24
+        ],
+        "counts": [
+          14,
+          7,
+          7
+        ],
+        "accuracy": [
+          28.000000000000004,
+          26.923076923076927,
+          29.166666666666664
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 14,
+        "runId": "a0ff1406-bb8d-48bf-bc21-db86c18b703f"
+      },
+      {
+        "clip": "rightfocusangle",
+        "reference": [
+          47,
+          24,
+          23
+        ],
+        "counts": [
+          24,
+          12,
+          12
+        ],
+        "accuracy": [
+          51.06382978723405,
+          50,
+          52.17391304347826
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 24,
+        "runId": "68852cb5-4edb-4512-a70e-59c59800335c"
+      }
+    ]
+  },
+  {
+    "variant": "focused",
+    "priorityOverall": [
+      53.84615384615385,
+      53.260869565217384,
+      54.44444444444445
+    ],
+    "allOverall": [
+      52.838427947598255,
+      52.58620689655172,
+      53.09734513274336
+    ],
+    "priorityClipsAt90": 0,
+    "rows": [
+      {
+        "clip": "backlegfocus",
+        "reference": [
+          45,
+          23,
+          22
+        ],
+        "counts": [
+          40,
+          20,
+          20
+        ],
+        "accuracy": [
+          88.88888888888889,
+          86.95652173913044,
+          90.9090909090909
+        ],
+        "eventCoverage": "partial",
+        "eventCount": 58,
+        "runId": "a0d4cc9e-9b82-4402-910f-52a58dbb0129"
+      },
+      {
+        "clip": "frontlegfocus",
+        "reference": [
+          50,
+          25,
+          25
+        ],
+        "counts": [
+          24,
+          12,
+          12
+        ],
+        "accuracy": [
+          48,
+          48,
+          48
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 24,
+        "runId": "79eb0481-f785-46d2-ba68-b56c514fe92d"
+      },
+      {
+        "clip": "fullbody2",
+        "reference": [
+          37,
+          18,
+          19
+        ],
+        "counts": [
+          21,
+          11,
+          10
+        ],
+        "accuracy": [
+          56.75675675675676,
+          61.111111111111114,
+          52.63157894736843
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 21,
+        "runId": "9218fb5b-2e0d-48a5-b4bb-0c3322f9b8fb"
+      },
+      {
+        "clip": "fullbody",
+        "reference": [
+          50,
+          26,
+          24
+        ],
+        "counts": [
+          13,
+          6,
+          7
+        ],
+        "accuracy": [
+          26,
+          23.076923076923073,
+          29.166666666666664
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 13,
+        "runId": "01d73abd-2cf3-4e95-a366-d477e8f84afa"
+      },
+      {
+        "clip": "rightfocusangle",
+        "reference": [
+          47,
+          24,
+          23
+        ],
+        "counts": [
+          23,
+          12,
+          11
+        ],
+        "accuracy": [
+          48.93617021276596,
+          50,
+          47.82608695652174
+        ],
+        "eventCoverage": "complete",
+        "eventCount": 23,
+        "runId": "ec1b0df1-a023-4f85-8d92-304c93b934c4"
+      }
+    ]
+  }
+]

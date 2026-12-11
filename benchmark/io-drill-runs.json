@@ -1,0 +1,2292 @@
+[
+  {
+    "clipId": "iodrill_backlegfocus_720p.mp4",
+    "variant": "baseline",
+    "id": "745d8f34-e5a7-4eb5-8dd5-ead309b1dd47",
+    "status": "completed",
+    "error": null,
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "durationSeconds": 20.366667,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 39,
+      "left": 20,
+      "right": 19,
+      "durationSeconds": 20.366667,
+      "events": [
+        {
+          "timeSeconds": 0.1,
+          "type": "touch",
+          "foot": "left",
+          "note": "Initial touch to start the drill"
+        },
+        {
+          "timeSeconds": 0.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 0.7,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 1,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 1.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 1.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 1.9,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 2.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 2.5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 2.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 3.1,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 3.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 3.7,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 4.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 4.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 4.9,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 5.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 5.5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 5.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 6.1,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 6.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 6.7,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 7,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 7.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 7.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 7.9,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 8.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 8.5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 8.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 9.1,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 9.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 9.7,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 10,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 10.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 10.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 10.9,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 11.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 11.5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 11.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 12.1,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 12.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 12.7,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 13,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 13.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 13.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 13.9,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 14.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 14.5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 14.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 15.1,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 15.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 15.7,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 16,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 16.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 16.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 16.9,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 17.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 17.5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 17.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 18.1,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 18.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 18.7,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 19,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 19.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 19.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 19.9,
+          "type": "touch",
+          "foot": "left",
+          "note": "Alternating touch"
+        },
+        {
+          "timeSeconds": 20.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Final observed touch"
+        }
+      ],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "drill execution",
+          "visibility": "clear",
+          "note": "Full view of lower legs and ball. Alternating foot touches are clearly visible throughout the clip."
+        }
+      ],
+      "eventCoverage": "partial",
+      "warnings": [
+        "The reported event count differs from the whole-clip total."
+      ],
+      "confidence": 0.95,
+      "speed": "moderate",
+      "description": "The player is performing a stationary ball control drill, alternating touches between the left and right foot using the inside of the foot to keep the ball moving side-to-side in a tight area."
+    },
+    "usage": {
+      "outputTokens": 3154,
+      "inputTokens": 15805
+    }
+  },
+  {
+    "clipId": "iodrill_backlegfocus_720p.mp4",
+    "variant": "focused",
+    "id": "a0d4cc9e-9b82-4402-910f-52a58dbb0129",
+    "status": "completed",
+    "error": null,
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "durationSeconds": 20.366667,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 40,
+      "left": 20,
+      "right": 20,
+      "durationSeconds": 20.366667,
+      "events": [
+        {
+          "timeSeconds": 0.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 0.5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 0.9,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 1.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 1.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 1.9,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 2.3,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 2.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 3,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 3.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 3.7,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 4.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 4.7,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 5.1,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 5.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 5.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 6.1,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 6.5,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 6.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 7.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 7.5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 7.9,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 8.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 8.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 8.9,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 9.3,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 9.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 10,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 10.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 10.7,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 11,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 11.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 11.7,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 12.1,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 12.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 12.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 13.1,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 13.5,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 13.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 14.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 14.5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 14.9,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 15.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 15.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 15.9,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 16.3,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 16.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 17,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 17.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 17.7,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 18,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 18.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 18.7,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 19.1,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 19.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        },
+        {
+          "timeSeconds": 19.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches ball"
+        },
+        {
+          "timeSeconds": 20.1,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches ball"
+        }
+      ],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "drill execution",
+          "visibility": "clear",
+          "note": "Player's lower legs and feet visible performing inside-outside drill on soccer ball. Ball and both feet clearly visible throughout."
+        }
+      ],
+      "eventCoverage": "partial",
+      "warnings": [
+        "The reported event count differs from the whole-clip total."
+      ],
+      "confidence": 0.95,
+      "speed": "moderate",
+      "description": "The player is performing an inside-outside sole roll drill, alternating feet to control the ball in a stationary position on the grass field."
+    },
+    "usage": {
+      "outputTokens": 2827,
+      "inputTokens": 15901
+    }
+  },
+  {
+    "clipId": "iodrill_frontlegfocus_720p.mp4",
+    "variant": "baseline",
+    "id": "546ecf0e-89a0-4bd7-81ee-42097127a7b4",
+    "status": "completed",
+    "error": null,
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "durationSeconds": 23.833333,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 47,
+      "left": 24,
+      "right": 23,
+      "durationSeconds": 23.833333,
+      "events": [
+        {
+          "timeSeconds": 0.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 0.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 1.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 2.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 3.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 3.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 4.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 5.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 6.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 6.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 7.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 8.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 9.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 9.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 10.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 11,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 11.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 12.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 12.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 13.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 14,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 14.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 15.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 15.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 16.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 17,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 17.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 18.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 18.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 19.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 20,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 20.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 21.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 21.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 22.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        },
+        {
+          "timeSeconds": 23,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot pushes ball forward"
+        },
+        {
+          "timeSeconds": 23.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball back"
+        }
+      ],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "drill execution",
+          "visibility": "clear",
+          "note": "Player is visible from waist down, performing alternating foot touches on the ball."
+        },
+        {
+          "timeSeconds": 12,
+          "phase": "drill execution",
+          "visibility": "clear",
+          "note": "Continuous alternating touches observed with clear visibility of feet and ball."
+        },
+        {
+          "timeSeconds": 23.8,
+          "phase": "drill execution",
+          "visibility": "clear",
+          "note": "Drill continues until end of clip with consistent rhythm."
+        }
+      ],
+      "eventCoverage": "partial",
+      "warnings": [
+        "Some events had invalid fields or timestamps outside the video."
+      ],
+      "confidence": 0.92,
+      "speed": "moderate",
+      "description": "The player is performing a stationary ball control drill, alternating touches between the left and right foot to keep the ball moving back and forth in front of them while leaning against a fence."
+    },
+    "usage": {
+      "outputTokens": 2531,
+      "inputTokens": 18250
+    }
+  },
+  {
+    "clipId": "iodrill_frontlegfocus_720p.mp4",
+    "variant": "focused",
+    "id": "79eb0481-f785-46d2-ba68-b56c514fe92d",
+    "status": "completed",
+    "error": null,
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "durationSeconds": 23.833333,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 24,
+      "left": 12,
+      "right": 12,
+      "durationSeconds": 23.833333,
+      "events": [
+        {
+          "timeSeconds": 0.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball to the right"
+        },
+        {
+          "timeSeconds": 0.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball to the left"
+        },
+        {
+          "timeSeconds": 1.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball to the right"
+        },
+        {
+          "timeSeconds": 2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball to the left"
+        },
+        {
+          "timeSeconds": 2.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball to the right"
+        },
+        {
+          "timeSeconds": 3.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball to the left"
+        },
+        {
+          "timeSeconds": 3.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball to the right"
+        },
+        {
+          "timeSeconds": 4.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball to the left"
+        },
+        {
+          "timeSeconds": 5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball to the right"
+        },
+        {
+          "timeSeconds": 5.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball to the left"
+        },
+        {
+          "timeSeconds": 6.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball to the right"
+        },
+        {
+          "timeSeconds": 6.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball to the left"
+        },
+        {
+          "timeSeconds": 7.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball to the right"
+        },
+        {
+          "timeSeconds": 8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball to the left"
+        },
+        {
+          "timeSeconds": 8.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball to the right"
+        },
+        {
+          "timeSeconds": 9.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball to the left"
+        },
+        {
+          "timeSeconds": 9.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball to the right"
+        },
+        {
+          "timeSeconds": 10.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball to the left"
+        },
+        {
+          "timeSeconds": 11,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball to the right"
+        },
+        {
+          "timeSeconds": 11.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball to the left"
+        },
+        {
+          "timeSeconds": 12.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball to the right"
+        },
+        {
+          "timeSeconds": 12.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball to the left"
+        },
+        {
+          "timeSeconds": 13.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball to the right"
+        },
+        {
+          "timeSeconds": 14,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball to the left"
+        }
+      ],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "drill_start",
+          "visibility": "clear",
+          "note": "Player begins inside-outside foot taps with ball between feet. Both feet and ball clearly visible."
+        },
+        {
+          "timeSeconds": 12,
+          "phase": "mid_drill",
+          "visibility": "clear",
+          "note": "Continuous alternating touches observed. Ball remains in control between feet."
+        },
+        {
+          "timeSeconds": 23.8,
+          "phase": "drill_end",
+          "visibility": "clear",
+          "note": "Drill continues consistently until end of clip. Final touches clearly visible."
+        }
+      ],
+      "eventCoverage": "complete",
+      "warnings": [],
+      "confidence": 0.92,
+      "speed": "moderate",
+      "description": "The player is performing a stationary ball control drill, repeatedly tapping the soccer ball back and forth between their feet using the inside of the foot. The player leans against a fence for support while keeping the ball close to their feet on the artificial turf."
+    },
+    "usage": {
+      "outputTokens": 1449,
+      "inputTokens": 18346
+    }
+  },
+  {
+    "clipId": "iodrill_fullbody2_720p.mp4",
+    "variant": "baseline",
+    "id": "42b7b5b1-aedb-45ca-8758-2b40fb2b3781",
+    "status": "completed",
+    "error": null,
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "durationSeconds": 22.933333,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 21,
+      "left": 10,
+      "right": 11,
+      "durationSeconds": 22.933333,
+      "events": [
+        {
+          "timeSeconds": 0.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball forward"
+        },
+        {
+          "timeSeconds": 0.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball back"
+        },
+        {
+          "timeSeconds": 1.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball forward"
+        },
+        {
+          "timeSeconds": 2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball back"
+        },
+        {
+          "timeSeconds": 2.7,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball forward"
+        },
+        {
+          "timeSeconds": 3.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball back"
+        },
+        {
+          "timeSeconds": 4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball forward"
+        },
+        {
+          "timeSeconds": 4.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball back"
+        },
+        {
+          "timeSeconds": 5.3,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball forward"
+        },
+        {
+          "timeSeconds": 5.9,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball back"
+        },
+        {
+          "timeSeconds": 6.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball forward"
+        },
+        {
+          "timeSeconds": 7.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball back"
+        },
+        {
+          "timeSeconds": 7.9,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball forward"
+        },
+        {
+          "timeSeconds": 8.5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball back"
+        },
+        {
+          "timeSeconds": 9.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball forward"
+        },
+        {
+          "timeSeconds": 9.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball back"
+        },
+        {
+          "timeSeconds": 10.5,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball forward"
+        },
+        {
+          "timeSeconds": 11.1,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball back"
+        },
+        {
+          "timeSeconds": 11.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball forward"
+        },
+        {
+          "timeSeconds": 12.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps ball back"
+        },
+        {
+          "timeSeconds": 13.1,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps ball forward"
+        }
+      ],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "drill execution",
+          "visibility": "clear",
+          "note": "Player begins alternating foot taps on the ball."
+        },
+        {
+          "timeSeconds": 13.5,
+          "phase": "drill execution",
+          "visibility": "clear",
+          "note": "Player continues alternating foot taps with consistent rhythm."
+        },
+        {
+          "timeSeconds": 20,
+          "phase": "drill conclusion",
+          "visibility": "clear",
+          "note": "Player stops tapping and stands still over the ball as timer reaches zero."
+        }
+      ],
+      "eventCoverage": "complete",
+      "warnings": [],
+      "confidence": 0.9,
+      "speed": "moderate",
+      "description": "The player is performing a stationary ball control drill, tapping the soccer ball back and forth between their feet in front of them on a practice field."
+    },
+    "usage": {
+      "outputTokens": 1230,
+      "inputTokens": 17761
+    }
+  },
+  {
+    "clipId": "iodrill_fullbody2_720p.mp4",
+    "variant": "focused",
+    "id": "9218fb5b-2e0d-48a5-b4bb-0c3322f9b8fb",
+    "status": "completed",
+    "error": null,
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "durationSeconds": 22.933333,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 21,
+      "left": 11,
+      "right": 10,
+      "durationSeconds": 22.933333,
+      "events": [
+        {
+          "timeSeconds": 0.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball to push it left."
+        },
+        {
+          "timeSeconds": 0.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside touches the ball to push it right."
+        },
+        {
+          "timeSeconds": 1,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball to push it left."
+        },
+        {
+          "timeSeconds": 1.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside touches the ball to push it right."
+        },
+        {
+          "timeSeconds": 1.9,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball to push it left."
+        },
+        {
+          "timeSeconds": 2.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside touches the ball to push it right."
+        },
+        {
+          "timeSeconds": 2.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball to push it left."
+        },
+        {
+          "timeSeconds": 3.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside touches the ball to push it right."
+        },
+        {
+          "timeSeconds": 3.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball to push it left."
+        },
+        {
+          "timeSeconds": 4.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside touches the ball to push it right."
+        },
+        {
+          "timeSeconds": 4.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball to push it left."
+        },
+        {
+          "timeSeconds": 5.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside touches the ball to push it right."
+        },
+        {
+          "timeSeconds": 5.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball to push it left."
+        },
+        {
+          "timeSeconds": 6.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside touches the ball to push it right."
+        },
+        {
+          "timeSeconds": 6.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball to push it left."
+        },
+        {
+          "timeSeconds": 7.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside touches the ball to push it right."
+        },
+        {
+          "timeSeconds": 7.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball to push it left."
+        },
+        {
+          "timeSeconds": 8.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside touches the ball to push it right."
+        },
+        {
+          "timeSeconds": 8.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball to push it left."
+        },
+        {
+          "timeSeconds": 9.3,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside touches the ball to push it right."
+        },
+        {
+          "timeSeconds": 9.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball to push it left."
+        }
+      ],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "drill execution",
+          "visibility": "clear",
+          "note": "Player is clearly visible performing the drill. Ball and feet are visible throughout the sequence."
+        },
+        {
+          "timeSeconds": 11,
+          "phase": "drill execution",
+          "visibility": "clear",
+          "note": "The alternating foot touches continue with clear visibility of the ball and feet."
+        },
+        {
+          "timeSeconds": 20,
+          "phase": "drill conclusion",
+          "visibility": "clear",
+          "note": "Player stops the drill and stands still with the ball at his feet."
+        }
+      ],
+      "eventCoverage": "complete",
+      "warnings": [],
+      "confidence": 0.9,
+      "speed": "moderate",
+      "description": "The player is performing a stationary ball control drill, alternating touches between the inside of the left and right feet to keep the ball moving side-to-side in front of them."
+    },
+    "usage": {
+      "outputTokens": 1348,
+      "inputTokens": 17857
+    }
+  },
+  {
+    "clipId": "iodrill_fullbody_720p.mp4",
+    "variant": "baseline",
+    "id": "1a6ffef9-cfe5-4de0-88de-f2399f2abfa7",
+    "status": "completed",
+    "error": null,
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "durationSeconds": 13.066667,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 13,
+      "left": 6,
+      "right": 7,
+      "durationSeconds": 13.066667,
+      "events": [
+        {
+          "timeSeconds": 0.5,
+          "type": "touch",
+          "foot": "right",
+          "note": "Initial touch with right foot to start the drill."
+        },
+        {
+          "timeSeconds": 1.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps the ball."
+        },
+        {
+          "timeSeconds": 2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot controls the ball."
+        },
+        {
+          "timeSeconds": 2.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot touches the ball."
+        },
+        {
+          "timeSeconds": 3.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot maintains control."
+        },
+        {
+          "timeSeconds": 4.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps the ball."
+        },
+        {
+          "timeSeconds": 5.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot touches the ball."
+        },
+        {
+          "timeSeconds": 6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot controls the ball."
+        },
+        {
+          "timeSeconds": 6.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot taps the ball."
+        },
+        {
+          "timeSeconds": 7.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot touches the ball."
+        },
+        {
+          "timeSeconds": 8.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot maintains control."
+        },
+        {
+          "timeSeconds": 9.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot taps the ball."
+        },
+        {
+          "timeSeconds": 10,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot touches the ball."
+        }
+      ],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "start",
+          "visibility": "clear",
+          "note": "Player is standing still with the ball at his feet, ready to begin the drill."
+        },
+        {
+          "timeSeconds": 6.5,
+          "phase": "middle",
+          "visibility": "clear",
+          "note": "Player continues alternating touches with both feet, maintaining good control."
+        },
+        {
+          "timeSeconds": 12,
+          "phase": "end",
+          "visibility": "clear",
+          "note": "Player continues the drill with consistent alternating touches until the end of the clip."
+        }
+      ],
+      "eventCoverage": "complete",
+      "warnings": [],
+      "confidence": 0.9,
+      "speed": "moderate",
+      "description": "The player is performing a stationary ball control drill, alternating touches between the left and right foot to keep the ball close while standing in place."
+    },
+    "usage": {
+      "outputTokens": 870,
+      "inputTokens": 10123
+    }
+  },
+  {
+    "clipId": "iodrill_fullbody_720p.mp4",
+    "variant": "focused",
+    "id": "01d73abd-2cf3-4e95-a366-d477e8f84afa",
+    "status": "completed",
+    "error": null,
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "durationSeconds": 13.066667,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 13,
+      "left": 6,
+      "right": 7,
+      "durationSeconds": 13.066667,
+      "events": [
+        {
+          "timeSeconds": 0.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball to start the drill."
+        },
+        {
+          "timeSeconds": 1,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside touches the ball."
+        },
+        {
+          "timeSeconds": 1.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot outside touches the ball."
+        },
+        {
+          "timeSeconds": 2.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches the ball."
+        },
+        {
+          "timeSeconds": 3.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball."
+        },
+        {
+          "timeSeconds": 4.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside touches the ball."
+        },
+        {
+          "timeSeconds": 5,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot outside touches the ball."
+        },
+        {
+          "timeSeconds": 5.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches the ball."
+        },
+        {
+          "timeSeconds": 6.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball."
+        },
+        {
+          "timeSeconds": 7.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside touches the ball."
+        },
+        {
+          "timeSeconds": 8.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot outside touches the ball."
+        },
+        {
+          "timeSeconds": 9,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot outside touches the ball."
+        },
+        {
+          "timeSeconds": 10,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside touches the ball."
+        }
+      ],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "drill start",
+          "visibility": "clear",
+          "note": "Player is standing over the ball, preparing to start the drill. Both feet and ball are clearly visible."
+        },
+        {
+          "timeSeconds": 6.5,
+          "phase": "mid-drill",
+          "visibility": "clear",
+          "note": "Player continues alternating touches. The ball and feet remain clearly visible throughout the sequence."
+        },
+        {
+          "timeSeconds": 12,
+          "phase": "drill end",
+          "visibility": "clear",
+          "note": "The player continues the drill until the end of the clip. Visibility remains consistent."
+        }
+      ],
+      "eventCoverage": "complete",
+      "warnings": [],
+      "confidence": 0.9,
+      "speed": "moderate",
+      "description": "The player is performing a stationary ball control drill, alternating between the inside and outside of both feet to keep the ball moving back and forth in front of them."
+    },
+    "usage": {
+      "outputTokens": 904,
+      "inputTokens": 10219
+    }
+  },
+  {
+    "clipId": "iodrill_rightfocusangle_720p.mp4",
+    "variant": "baseline",
+    "id": "b374aa7a-6092-4928-b812-f8e993c325cc",
+    "status": "completed",
+    "error": null,
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "durationSeconds": 23.6,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 23,
+      "left": 12,
+      "right": 11,
+      "durationSeconds": 23.6,
+      "events": [
+        {
+          "timeSeconds": 0.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Initial left foot tap on the ball"
+        },
+        {
+          "timeSeconds": 0.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot tap"
+        },
+        {
+          "timeSeconds": 1.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot tap"
+        },
+        {
+          "timeSeconds": 2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot tap"
+        },
+        {
+          "timeSeconds": 2.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot tap"
+        },
+        {
+          "timeSeconds": 3.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot tap"
+        },
+        {
+          "timeSeconds": 3.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot tap"
+        },
+        {
+          "timeSeconds": 4.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot tap"
+        },
+        {
+          "timeSeconds": 5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot tap"
+        },
+        {
+          "timeSeconds": 5.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot tap"
+        },
+        {
+          "timeSeconds": 6.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot tap"
+        },
+        {
+          "timeSeconds": 6.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot tap"
+        },
+        {
+          "timeSeconds": 7.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot tap"
+        },
+        {
+          "timeSeconds": 8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot tap"
+        },
+        {
+          "timeSeconds": 8.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot tap"
+        },
+        {
+          "timeSeconds": 9.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot tap"
+        },
+        {
+          "timeSeconds": 9.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot tap"
+        },
+        {
+          "timeSeconds": 10.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot tap"
+        },
+        {
+          "timeSeconds": 11,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot tap"
+        },
+        {
+          "timeSeconds": 11.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot tap"
+        },
+        {
+          "timeSeconds": 12.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot tap"
+        },
+        {
+          "timeSeconds": 12.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot tap"
+        },
+        {
+          "timeSeconds": 13.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot tap"
+        }
+      ],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "drill execution",
+          "visibility": "clear",
+          "note": "Player visible from waist down, performing alternating foot taps on the ball."
+        },
+        {
+          "timeSeconds": 12,
+          "phase": "drill execution",
+          "visibility": "clear",
+          "note": "Continuous alternating foot taps observed with clear visibility of foot-to-ball contact."
+        },
+        {
+          "timeSeconds": 23,
+          "phase": "drill execution",
+          "visibility": "clear",
+          "note": "Drill continues with consistent rhythm until end of clip."
+        }
+      ],
+      "eventCoverage": "complete",
+      "warnings": [],
+      "confidence": 0.95,
+      "speed": "moderate",
+      "description": "The player is performing a stationary ball control drill, tapping the soccer ball back and forth between their feet on artificial turf. The drill focuses on close control and alternating foot touches."
+    },
+    "usage": {
+      "outputTokens": 1293,
+      "inputTokens": 18250
+    }
+  },
+  {
+    "clipId": "iodrill_rightfocusangle_720p.mp4",
+    "variant": "focused",
+    "id": "ec1b0df1-a023-4f85-8d92-304c93b934c4",
+    "status": "completed",
+    "error": null,
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "durationSeconds": 23.6,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 23,
+      "left": 12,
+      "right": 11,
+      "durationSeconds": 23.6,
+      "events": [
+        {
+          "timeSeconds": 0.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside taps the ball forward."
+        },
+        {
+          "timeSeconds": 1,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside taps the ball back."
+        },
+        {
+          "timeSeconds": 1.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside taps the ball forward."
+        },
+        {
+          "timeSeconds": 2.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside taps the ball back."
+        },
+        {
+          "timeSeconds": 3.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside taps the ball forward."
+        },
+        {
+          "timeSeconds": 4.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside taps the ball back."
+        },
+        {
+          "timeSeconds": 5,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside taps the ball forward."
+        },
+        {
+          "timeSeconds": 5.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside taps the ball back."
+        },
+        {
+          "timeSeconds": 6.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside taps the ball forward."
+        },
+        {
+          "timeSeconds": 7.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside taps the ball back."
+        },
+        {
+          "timeSeconds": 8.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside taps the ball forward."
+        },
+        {
+          "timeSeconds": 9,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside taps the ball back."
+        },
+        {
+          "timeSeconds": 9.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside taps the ball forward."
+        },
+        {
+          "timeSeconds": 10.6,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside taps the ball back."
+        },
+        {
+          "timeSeconds": 11.4,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside taps the ball forward."
+        },
+        {
+          "timeSeconds": 12.2,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside taps the ball back."
+        },
+        {
+          "timeSeconds": 13,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside taps the ball forward."
+        },
+        {
+          "timeSeconds": 13.8,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside taps the ball back."
+        },
+        {
+          "timeSeconds": 14.6,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside taps the ball forward."
+        },
+        {
+          "timeSeconds": 15.4,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside taps the ball back."
+        },
+        {
+          "timeSeconds": 16.2,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside taps the ball forward."
+        },
+        {
+          "timeSeconds": 17,
+          "type": "touch",
+          "foot": "right",
+          "note": "Right foot inside taps the ball back."
+        },
+        {
+          "timeSeconds": 17.8,
+          "type": "touch",
+          "foot": "left",
+          "note": "Left foot inside taps the ball forward."
+        }
+      ],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "drill start",
+          "visibility": "clear",
+          "note": "Player begins alternating inside-of-foot taps with the ball stationary on the turf."
+        },
+        {
+          "timeSeconds": 12,
+          "phase": "mid-drill",
+          "visibility": "clear",
+          "note": "Continuous alternating touches observed with clear visibility of both feet and ball."
+        }
+      ],
+      "eventCoverage": "complete",
+      "warnings": [],
+      "confidence": 0.9,
+      "speed": "moderate",
+      "description": "The player is performing a stationary ball control drill on a green turf field. They are using alternating inside-of-foot taps to keep the ball moving back and forth between their feet without letting it roll away, practicing close control and touch."
+    },
+    "usage": {
+      "outputTokens": 1395,
+      "inputTokens": 18346
+    }
+  }
+]

@@ -1,0 +1,162 @@
+{
+  "baseline": {
+    "timingToleranceSeconds": 0.5,
+    "groups": {
+      "exploratory penalty-taker contact": {
+        "clips": 2,
+        "clipsWithResult": 2,
+        "counts": {
+          "total": {
+            "scored": 2,
+            "meanSignedError": 0,
+            "meanAbsoluteError": 0
+          },
+          "left": {
+            "scored": 0,
+            "meanSignedError": null,
+            "meanAbsoluteError": null
+          },
+          "right": {
+            "scored": 0,
+            "meanSignedError": null,
+            "meanAbsoluteError": null
+          }
+        },
+        "eventPrecision": 1,
+        "eventRecall": 1,
+        "exhaustiveClips": 2,
+        "matchedEvents": 2,
+        "meanAbsoluteTimeErrorSeconds": 0.19999999999999996,
+        "footLabeledMatches": 0,
+        "footPredictionCoverage": null,
+        "footLabelAccuracy": null
+      }
+    },
+    "clips": [
+      {
+        "clipId": "dynamo-penalty",
+        "metric": "exploratory penalty-taker contact",
+        "runId": "ccbbb4bd-5eb4-408e-bd47-a934af082d9d",
+        "available": true,
+        "model": "pegasus1.6",
+        "promptVersion": 1,
+        "schemaVersion": 1,
+        "usage": {
+          "outputTokens": 342,
+          "inputTokens": 8251
+        },
+        "elapsedSeconds": 41.814,
+        "errors": {
+          "total": 0
+        },
+        "timing": {
+          "matched": 1,
+          "references": 1,
+          "meanAbsoluteTimeErrorSeconds": 0.254
+        }
+      },
+      {
+        "clipId": "partizan-penalty",
+        "metric": "exploratory penalty-taker contact",
+        "runId": "7be26f01-102f-45c9-901f-59905d0e2900",
+        "available": true,
+        "model": "pegasus1.6",
+        "promptVersion": 1,
+        "schemaVersion": 1,
+        "usage": {
+          "outputTokens": 403,
+          "inputTokens": 4945
+        },
+        "elapsedSeconds": 33.692,
+        "errors": {
+          "total": 0
+        },
+        "timing": {
+          "matched": 1,
+          "references": 1,
+          "meanAbsoluteTimeErrorSeconds": 0.1459999999999999
+        }
+      }
+    ]
+  },
+  "focused": {
+    "timingToleranceSeconds": 0.5,
+    "groups": {
+      "exploratory penalty-taker contact": {
+        "clips": 2,
+        "clipsWithResult": 2,
+        "counts": {
+          "total": {
+            "scored": 2,
+            "meanSignedError": -0.5,
+            "meanAbsoluteError": 0.5
+          },
+          "left": {
+            "scored": 0,
+            "meanSignedError": null,
+            "meanAbsoluteError": null
+          },
+          "right": {
+            "scored": 0,
+            "meanSignedError": null,
+            "meanAbsoluteError": null
+          }
+        },
+        "eventPrecision": 0,
+        "eventRecall": 0,
+        "exhaustiveClips": 2,
+        "matchedEvents": 0,
+        "meanAbsoluteTimeErrorSeconds": null,
+        "footLabeledMatches": 0,
+        "footPredictionCoverage": null,
+        "footLabelAccuracy": null
+      }
+    },
+    "clips": [
+      {
+        "clipId": "dynamo-penalty",
+        "metric": "exploratory penalty-taker contact",
+        "runId": "cf3e7e9b-b5b4-4487-b125-f4d1fc987f7e",
+        "available": true,
+        "model": "pegasus1.6",
+        "promptVersion": 1,
+        "schemaVersion": 1,
+        "usage": {
+          "outputTokens": 349,
+          "inputTokens": 8315
+        },
+        "elapsedSeconds": 23.132,
+        "errors": {
+          "total": -1
+        },
+        "timing": {
+          "matched": 0,
+          "references": 1,
+          "meanAbsoluteTimeErrorSeconds": null
+        }
+      },
+      {
+        "clipId": "partizan-penalty",
+        "metric": "exploratory penalty-taker contact",
+        "runId": "4a471dc5-545d-4362-b8a4-91206d4a42f3",
+        "available": true,
+        "model": "pegasus1.6",
+        "promptVersion": 1,
+        "schemaVersion": 1,
+        "usage": {
+          "outputTokens": 391,
+          "inputTokens": 5009
+        },
+        "elapsedSeconds": 16.221,
+        "errors": {
+          "total": 0
+        },
+        "timing": {
+          "matched": 0,
+          "references": 1,
+          "meanAbsoluteTimeErrorSeconds": null
+        }
+      }
+    ]
+  }
+}

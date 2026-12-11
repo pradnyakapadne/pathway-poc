@@ -1,0 +1,125 @@
+[
+  {
+    "id": "cf3e7e9b-b5b4-4487-b125-f4d1fc987f7e",
+    "video": {
+      "id": "e9574efe-fd02-4140-93ce-7bee08e5cb6b",
+      "name": "dynamo-penalty.webm",
+      "durationSeconds": 10.466,
+      "origin": "pathway",
+      "expired": false,
+      "reusable": true,
+      "playbackAvailable": true
+    },
+    "status": "completed",
+    "prompt": "Analyze visible foot-to-ball contacts in this football drill.\r\nCount one touch per distinct contact. Exclude bounces, near misses and inferred contacts.\r\nReturn whole-clip total, left and right counts or null when a count is indeterminate.\r\nUse the player's anatomical left and right. If the contact is clear but the foot is\r\nunclear, set its foot to unknown. Include only observed contacts in events and use\r\nseconds relative to the beginning of the video, with fractional seconds if supported.\r\nUse complete coverage only when the contact list covers the entire clip. Mark gaps,\r\nocclusion and uncertainty in observations using times relative to the clip start.\r\nDo not generate regular timestamps to fill gaps. Confidence is an estimate from 0 to 1.\r\nDescribe the drill and report a qualitative movement speed.\r\nCount only visible foot-to-ball contacts by the player taking the penalty, through their follow-through.\r\nLocate the stationary ball and the striker. Find the first frame where the strike causes the ball to move and estimate contact time just before departure. Use unknown if the kicking foot is not clear. If the strike is visible but cannot be timed, mark partial coverage. Exclude run-up, ball travel and other players.",
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "createdAt": 1796834583396,
+    "updatedAt": 1796834606528,
+    "error": null,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 0,
+      "left": 0,
+      "right": 0,
+      "durationSeconds": 10.466,
+      "events": [],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "preparation",
+          "visibility": "occluded",
+          "note": "Wide shot of the pitch. Players are visible in the distance but too small to identify specific actions or foot contacts."
+        },
+        {
+          "timeSeconds": 5.5,
+          "phase": "transition",
+          "visibility": "unknown",
+          "note": "Camera pans rapidly away from the field towards the spectator stands. The view of the pitch is lost."
+        },
+        {
+          "timeSeconds": 7,
+          "phase": "post-action",
+          "visibility": "clear",
+          "note": "Camera is now focused entirely on the crowd in the stands celebrating. No field action is visible."
+        }
+      ],
+      "eventCoverage": "partial",
+      "warnings": [],
+      "confidence": 0.8,
+      "speed": "uncertain",
+      "description": "The video shows a wide view of a football stadium during a match. The camera initially focuses on the pitch where players are positioned, but the distance is too great to discern specific foot-to-ball contacts. Around 5-6 seconds, the camera pans away from the field to the stands, showing spectators celebrating. No penalty kick drill or specific player striking a stationary ball is visible in this clip."
+    },
+    "usage": {
+      "outputTokens": 349,
+      "inputTokens": 8315
+    },
+    "clipId": "dynamo-penalty"
+  },
+  {
+    "id": "4a471dc5-545d-4362-b8a4-91206d4a42f3",
+    "video": {
+      "id": "10b95194-9242-4a50-94de-7ffedfa5f159",
+      "name": "partizan-penalty.webm",
+      "durationSeconds": 5.85,
+      "origin": "pathway",
+      "expired": false,
+      "reusable": true,
+      "playbackAvailable": true
+    },
+    "status": "completed",
+    "prompt": "Analyze visible foot-to-ball contacts in this football drill.\r\nCount one touch per distinct contact. Exclude bounces, near misses and inferred contacts.\r\nReturn whole-clip total, left and right counts or null when a count is indeterminate.\r\nUse the player's anatomical left and right. If the contact is clear but the foot is\r\nunclear, set its foot to unknown. Include only observed contacts in events and use\r\nseconds relative to the beginning of the video, with fractional seconds if supported.\r\nUse complete coverage only when the contact list covers the entire clip. Mark gaps,\r\nocclusion and uncertainty in observations using times relative to the clip start.\r\nDo not generate regular timestamps to fill gaps. Confidence is an estimate from 0 to 1.\r\nDescribe the drill and report a qualitative movement speed.\r\nCount only visible foot-to-ball contacts by the player taking the penalty, through their follow-through.\r\nLocate the stationary ball and the striker. Find the first frame where the strike causes the ball to move and estimate contact time just before departure. Use unknown if the kicking foot is not clear. If the strike is visible but cannot be timed, mark partial coverage. Exclude run-up, ball travel and other players.",
+    "model": "pegasus1.6",
+    "promptVersion": 1,
+    "schemaVersion": 1,
+    "createdAt": 1796834608827,
+    "updatedAt": 1796834625048,
+    "error": null,
+    "analysis": {
+      "schemaVersion": 1,
+      "total": 1,
+      "left": 0,
+      "right": 1,
+      "durationSeconds": 5.85,
+      "events": [
+        {
+          "timeSeconds": 3,
+          "type": "touch",
+          "foot": "right",
+          "note": "The striker in white strikes the ball with their right foot to take the penalty kick. The contact is visible but distant."
+        }
+      ],
+      "observations": [
+        {
+          "timeSeconds": 0,
+          "phase": "run-up",
+          "visibility": "clear",
+          "note": "The striker is approaching the ball from a distance. The ball is stationary on the penalty spot."
+        },
+        {
+          "timeSeconds": 2.5,
+          "phase": "strike",
+          "visibility": "occluded",
+          "note": "The player makes contact with the ball. Due to the long distance and low resolution, the specific foot is inferred based on body mechanics, but the contact itself is visible."
+        },
+        {
+          "timeSeconds": 3.5,
+          "phase": "follow-through",
+          "visibility": "clear",
+          "note": "The ball is traveling towards the goal. The player follows through with the kick."
+        }
+      ],
+      "eventCoverage": "partial",
+      "warnings": [],
+      "confidence": 0.6,
+      "speed": "moderate",
+      "description": "A penalty kick drill is taking place in a stadium at night. A player in a white kit approaches the stationary ball from a distance, performs a run-up, and strikes the ball towards the goal. The goalkeeper dives to make a save."
+    },
+    "usage": {
+      "outputTokens": 391,
+      "inputTokens": 5009
+    },
+    "clipId": "partizan-penalty"
+  }
+]

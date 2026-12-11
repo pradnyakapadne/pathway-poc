@@ -1,0 +1,79 @@
+{
+  "footage": "D:/VirtueCloud/VirtueCloud_QA_Evidence/Pathway_POC/Video/Anotated_videos",
+  "prompts": {
+    "baseline": "Analyze visible foot-to-ball contacts in this football drill.\nCount one touch per distinct contact. Exclude bounces, near misses and inferred contacts.\nReturn whole-clip total, left and right counts or null when a count is indeterminate.\nUse the player's anatomical left and right. If the contact is clear but the foot is\nunclear, set its foot to unknown. Include only observed contacts in events and use\nseconds relative to the beginning of the video, with fractional seconds if supported.\nUse complete coverage only when the contact list covers the entire clip. Mark gaps,\nocclusion and uncertainty in observations using times relative to the clip start.\nDo not generate regular timestamps to fill gaps. Confidence is an estimate from 0 to 1.\nDescribe the drill and report a qualitative movement speed.",
+    "focused": "Analyze visible foot-to-ball contacts in this football drill.\nCount one touch per distinct contact. Exclude bounces, near misses and inferred contacts.\nReturn whole-clip total, left and right counts or null when a count is indeterminate.\nUse the player's anatomical left and right. If the contact is clear but the foot is\nunclear, set its foot to unknown. Include only observed contacts in events and use\nseconds relative to the beginning of the video, with fractional seconds if supported.\nUse complete coverage only when the contact list covers the entire clip. Mark gaps,\nocclusion and uncertainty in observations using times relative to the clip start.\nDo not generate regular timestamps to fill gaps. Confidence is an estimate from 0 to 1.\nDescribe the drill and report a qualitative movement speed.\nTrack the ball and both feet through the entire inside-outside drill. For each distinct touch, look for the frame where the foot visibly meets the ball. Use any immediate change in the ball's direction or speed to help localize the contact, including when the ball is already moving. Timestamp the contact itself. Assign the player's anatomical kicking foot only when visible. If a contact is visible but cannot be timed, mark partial coverage. Exclude foot movements with no visible contact."
+  },
+  "submissions": [
+    {
+      "file": "iodrill_backlegfocus_720p.mp4",
+      "variant": "baseline",
+      "id": "745d8f34-e5a7-4eb5-8dd5-ead309b1dd47",
+      "status": "queued",
+      "reused": false
+    },
+    {
+      "file": "iodrill_backlegfocus_720p.mp4",
+      "variant": "focused",
+      "id": "a0d4cc9e-9b82-4402-910f-52a58dbb0129",
+      "status": "queued",
+      "reused": false
+    },
+    {
+      "file": "iodrill_frontlegfocus_720p.mp4",
+      "variant": "baseline",
+      "id": "546ecf0e-89a0-4bd7-81ee-42097127a7b4",
+      "status": "queued",
+      "reused": false
+    },
+    {
+      "file": "iodrill_frontlegfocus_720p.mp4",
+      "variant": "focused",
+      "id": "79eb0481-f785-46d2-ba68-b56c514fe92d",
+      "status": "queued",
+      "reused": false
+    },
+    {
+      "file": "iodrill_fullbody2_720p.mp4",
+      "variant": "baseline",
+      "id": "42b7b5b1-aedb-45ca-8758-2b40fb2b3781",
+      "status": "queued",
+      "reused": false
+    },
+    {
+      "file": "iodrill_fullbody2_720p.mp4",
+      "variant": "focused",
+      "id": "9218fb5b-2e0d-48a5-b4bb-0c3322f9b8fb",
+      "status": "queued",
+      "reused": false
+    },
+    {
+      "file": "iodrill_fullbody_720p.mp4",
+      "variant": "baseline",
+      "id": "1a6ffef9-cfe5-4de0-88de-f2399f2abfa7",
+      "status": "queued",
+      "reused": false
+    },
+    {
+      "file": "iodrill_fullbody_720p.mp4",
+      "variant": "focused",
+      "id": "01d73abd-2cf3-4e95-a366-d477e8f84afa",
+      "status": "queued",
+      "reused": false
+    },
+    {
+      "file": "iodrill_rightfocusangle_720p.mp4",
+      "variant": "baseline",
+      "id": "b374aa7a-6092-4928-b812-f8e993c325cc",
+      "status": "queued",
+      "reused": false
+    },
+    {
+      "file": "iodrill_rightfocusangle_720p.mp4",
+      "variant": "focused",
+      "id": "ec1b0df1-a023-4f85-8d92-304c93b934c4",
+      "status": "queued",
+      "reused": false
+    }
+  ]
+}

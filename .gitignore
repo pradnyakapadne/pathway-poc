@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Server data and uploads
+server/data/
+server/uploads/
+uploads/
+
+# Build files
+dist/
+build/
+
+# Video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Logs
+*.log
+
+# Temporary files
+temp/
+tmp/
+__pycache__/
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Internal implementation document
+Pathway MVP Implementation Plan.docx
